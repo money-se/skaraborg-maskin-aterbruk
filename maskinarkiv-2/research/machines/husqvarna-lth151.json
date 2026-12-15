@@ -3,7 +3,7 @@
   "slug": "husqvarna-lth151",
   "status": "needs_research",
   "reviewDate": "2026-12-15",
-  "scope": "Avgränsad rättelse och verifiering av originalsökvägar. Ingen fullständig releasegranskning eller nytt modellövergripande säkerhetsvärde.",
+  "scope": "Avgränsad granskning av originalmanualer, säkerhetsuppgift och katalognumren för två remtyper på tre produktnummer. Ingen fullständig releasegranskning.",
   "sources": [
     {
       "id": "om-96011011200",
@@ -25,6 +25,27 @@
       "title": "Husqvarna LTH151 – bruksanvisning 96041020700",
       "document": "OM, LTH151, 96041020700, 2010-09",
       "url": "https://content.tdr.dss.husqvarnagroup.net/pub000046231/doc000082753"
+    },
+    {
+      "id": "ipl-96011011300",
+      "tier": 1,
+      "title": "Husqvarnas illustrerade reservdelskatalog LTH151 96011011300",
+      "document": "IPL LTH151 96011011300, 2006-01 (kopia av tillverkarens katalog)",
+      "url": "https://www.xn--grsklipparbutiken-rqb.se/dokument/bibliotek/Image/Akgrasklippare/LTH151/IPL.-LTH151%2C-96011011300%2C-2006-01_wm.pdf"
+    },
+    {
+      "id": "ipl-96041001903",
+      "tier": 1,
+      "title": "Husqvarnas illustrerade reservdelskatalog LTH151 96041001903",
+      "document": "IPL LTH151 96041001903, 2008-01 (kopia av tillverkarens katalog)",
+      "url": "https://easyconcept-motoculture.com/vues_eclatees/Husqvarna/TRACTEURS/LTH%20151/LTH%20151%2096041001903%202008-01/lth-151-96041001903-2008-01.pdf"
+    },
+    {
+      "id": "ipl-96041020700",
+      "tier": 1,
+      "title": "Husqvarnas illustrerade reservdelskatalog LTH151 96041020700",
+      "document": "IPL LTH151 96041020700, 2010-10 (kopia av tillverkarens katalog)",
+      "url": "https://www.motoculture-jardin.com/forum/upload/_other2017/1497175754_HUSI2010_AAaa__96041020700.pdf"
     }
   ],
   "claims": [
@@ -72,6 +93,60 @@
       "grade": "A",
       "sourceId": "om-96041020700",
       "topic": "G"
+    },
+    {
+      "id": "drivrem-96011011300",
+      "statement": "Drivrem har originalets katalognummer 532 14 02-94; eventuellt senare ersättningsnummer ej verifierat.",
+      "variant": "96011011300",
+      "locator": "PDF-sida 24, position 57",
+      "grade": "A",
+      "sourceId": "ipl-96011011300",
+      "topic": "K"
+    },
+    {
+      "id": "klipprem-96011011300",
+      "statement": "Klipprem har originalets katalognummer 532 19 32-14; eventuellt senare ersättningsnummer ej verifierat.",
+      "variant": "96011011300",
+      "locator": "PDF-sida 8, position 68",
+      "grade": "A",
+      "sourceId": "ipl-96011011300",
+      "topic": "K"
+    },
+    {
+      "id": "drivrem-96041001903",
+      "statement": "Drivrem har originalets katalognummer 532 12 59-07; eventuellt senare ersättningsnummer ej verifierat.",
+      "variant": "96041001903",
+      "locator": "PDF-sida 10, position 56",
+      "grade": "A",
+      "sourceId": "ipl-96041001903",
+      "topic": "K"
+    },
+    {
+      "id": "klipprem-96041001903",
+      "statement": "Klipprem har originalets katalognummer 532 40 83-81; eventuellt senare ersättningsnummer ej verifierat.",
+      "variant": "96041001903",
+      "locator": "PDF-sida 16, position 68",
+      "grade": "A",
+      "sourceId": "ipl-96041001903",
+      "topic": "K"
+    },
+    {
+      "id": "drivrem-96041020700",
+      "statement": "Drivrem har originalets katalognummer 532 13 09-69; eventuellt senare ersättningsnummer ej verifierat.",
+      "variant": "96041020700",
+      "locator": "PDF-sida 10, position 56",
+      "grade": "A",
+      "sourceId": "ipl-96041020700",
+      "topic": "K"
+    },
+    {
+      "id": "klipprem-96041020700",
+      "statement": "Klipprem har originalets katalognummer 532 40 83-81; eventuellt senare ersättningsnummer ej verifierat.",
+      "variant": "96041020700",
+      "locator": "PDF-sida 16, position 68",
+      "grade": "A",
+      "sourceId": "ipl-96041020700",
+      "topic": "K"
     }
   ],
   "topics": {
@@ -117,7 +192,7 @@
     },
     "K": {
       "state": "gap",
-      "note": "Reservdelsnummer och ersättningsnummer behöver kontrolleras mot rätt reservdelskatalog."
+      "note": "Driv- och klipprem verifierade i tre kataloger. Ersättningsnummer och övriga reservdelar behöver kontrolleras per produktnummer."
     },
     "L": {
       "state": "gap",
@@ -130,6 +205,7 @@
   },
   "gaps": [
     "Komplettera övriga produktversioner, reservdelsunderlag och forskningsområden inför release.",
-    "Ingen fullständig manuell releasegranskning har gjorts."
+    "Ingen fullständig manuell releasegranskning har gjorts.",
+    "Verifiera remvarianter för övriga produktnummer, eventuella originalersättningar och separat monterade aggregat."
   ]
 }
