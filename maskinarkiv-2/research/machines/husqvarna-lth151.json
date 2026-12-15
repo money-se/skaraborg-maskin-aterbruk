@@ -3,7 +3,7 @@
   "slug": "husqvarna-lth151",
   "status": "needs_research",
   "reviewDate": "2026-12-15",
-  "scope": "Avgränsad granskning av originalmanualer, säkerhetsuppgift och katalognumren för två remtyper på tre produktnummer. Ingen fullständig releasegranskning.",
+  "scope": "Avgränsad granskning av manualer och säkerhet, remmar för tre produktnummer, transmissioner för fem samt motorbeteckningar för två. Ingen fullständig releasegranskning.",
   "sources": [
     {
       "id": "om-96011011200",
@@ -46,6 +46,27 @@
       "title": "Husqvarnas illustrerade reservdelskatalog LTH151 96041020700",
       "document": "IPL LTH151 96041020700, 2010-10 (kopia av tillverkarens katalog)",
       "url": "https://www.motoculture-jardin.com/forum/upload/_other2017/1497175754_HUSI2010_AAaa__96041020700.pdf"
+    },
+    {
+      "id": "ipl-96011000200",
+      "tier": 1,
+      "title": "Husqvarnas illustrerade reservdelskatalog LTH151 96011000200",
+      "document": "IPL LTH151 96011000200, 2005-01 (kopia av tillverkarens katalog)",
+      "url": "https://easyconcept-motoculture.com/vues_eclatees/Husqvarna/TRACTEURS/LTH%20151/LTH%20151%2096011000200%202005-01/lth-151-96011000200-954170241-2005-01.pdf"
+    },
+    {
+      "id": "ipl-96011011300-drive-copy",
+      "tier": 1,
+      "title": "Husqvarnas illustrerade reservdelskatalog LTH151 96011011300",
+      "document": "IPL LTH151 96011011300, 2006-01 (kopia av tillverkarens katalog)",
+      "url": "https://easyconcept-motoculture.com/vues_eclatees/Husqvarna/TRACTEURS/LTH%20151/LTH%20151%2096011011300%202006-01/lth-151-96011011300-2006-01.pdf"
+    },
+    {
+      "id": "ipl-96041001900",
+      "tier": 1,
+      "title": "Husqvarnas illustrerade reservdelskatalog LTH151 96041001900",
+      "document": "IPL LTH151 96041001900, 2007-02 (kopia av tillverkarens katalog)",
+      "url": "https://www.herriberry.eu/docsav/vues/HUSQVARNA/LTH151%20-%202007.pdf"
     }
   ],
   "claims": [
@@ -147,6 +168,69 @@
       "grade": "A",
       "sourceId": "ipl-96041020700",
       "topic": "K"
+    },
+    {
+      "id": "transmission-96011000200",
+      "statement": "Transmissionen i maskinens reservdelskatalog betecknas Hydro-Gear 322-0510. Detta bekräftar inte utbytbarhet.",
+      "variant": "96011000200",
+      "locator": "PDF-sida 8, DRIVE position 1",
+      "grade": "A",
+      "sourceId": "ipl-96011000200",
+      "topic": "D"
+    },
+    {
+      "id": "transmission-96011011300",
+      "statement": "Transmissionen i maskinens reservdelskatalog betecknas Hydro-Gear 322-0510. Detta bekräftar inte utbytbarhet.",
+      "variant": "96011011300",
+      "locator": "PDF-sida 10, DRIVE position 1",
+      "grade": "A",
+      "sourceId": "ipl-96011011300-drive-copy",
+      "topic": "D"
+    },
+    {
+      "id": "transmission-96041001900",
+      "statement": "Transmissionen i maskinens reservdelskatalog betecknas Hydro 351-0510. Detta bekräftar inte utbytbarhet.",
+      "variant": "96041001900",
+      "locator": "PDF-sida 10, DRIVE position 1",
+      "grade": "A",
+      "sourceId": "ipl-96041001900",
+      "topic": "D"
+    },
+    {
+      "id": "transmission-96041001903",
+      "statement": "Transmissionen i maskinens reservdelskatalog betecknas Hydro-Gear T2. Detta bekräftar inte utbytbarhet.",
+      "variant": "96041001903",
+      "locator": "PDF-sida 10, DRIVE position 1",
+      "grade": "A",
+      "sourceId": "ipl-96041001903",
+      "topic": "D"
+    },
+    {
+      "id": "transmission-96041020700",
+      "statement": "Transmissionen i maskinens reservdelskatalog betecknas Tuff Torq K46BA. Detta bekräftar inte utbytbarhet.",
+      "variant": "96041020700",
+      "locator": "PDF-sida 10, DRIVE position 1",
+      "grade": "A",
+      "sourceId": "ipl-96041020700",
+      "topic": "D"
+    },
+    {
+      "id": "motor-96041001903",
+      "statement": "Motorn anges som Kohler SV470, utan angivet specsuffix. Kontrollera märkningen på den monterade motorn.",
+      "variant": "96041001903",
+      "locator": "PDF-sida 12, ENGINE position 1",
+      "grade": "A",
+      "sourceId": "ipl-96041001903",
+      "topic": "C"
+    },
+    {
+      "id": "motor-96041020700",
+      "statement": "Motorn anges som Kohler SV470-3212. Kontrollera märkningen på den monterade motorn.",
+      "variant": "96041020700",
+      "locator": "PDF-sida 12, ENGINE position 1",
+      "grade": "A",
+      "sourceId": "ipl-96041020700",
+      "topic": "C"
     }
   ],
   "topics": {
@@ -160,11 +244,11 @@
     },
     "C": {
       "state": "gap",
-      "note": "Motorerna är inte verifierade systematiskt per produktnummer i denna säkerhetsgranskning."
+      "note": "Två motorbeteckningar är kontrollerade i respektive originalkatalog. Övriga motorvarianter och motorns servicevärden är inte fullt granskade."
     },
     "D": {
       "state": "gap",
-      "note": "Transmissionerna är inte verifierade systematiskt per produktnummer här."
+      "note": "Fem transmissioner har kontrollerats per produktnummer. Växellådornas reservdelar, ersättningsenheter och kompatibilitet är inte granskade."
     },
     "E": {
       "state": "gap",
@@ -206,6 +290,7 @@
   "gaps": [
     "Komplettera övriga produktversioner, reservdelsunderlag och forskningsområden inför release.",
     "Ingen fullständig manuell releasegranskning har gjorts.",
-    "Verifiera remvarianter för övriga produktnummer, eventuella originalersättningar och separat monterade aggregat."
+    "Verifiera remvarianter för övriga produktnummer, eventuella originalersättningar och separat monterade aggregat.",
+    "Fyll på motor- och transmissionsmatrisen för fler produktnummer; verifiera separata monterings- och kompatibilitetsuppgifter innan sådana publiceras."
   ]
 }
