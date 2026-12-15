@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "slug": "husqvarna-lth151",
+  "status": "needs_research",
+  "reviewDate": "2026-12-15",
+  "scope": "Avgränsad rättelse och verifiering av originalsökvägar. Ingen fullständig releasegranskning eller nytt modellövergripande säkerhetsvärde.",
+  "sources": [
+    {
+      "id": "om-96011011200",
+      "tier": 1,
+      "title": "Husqvarna LTH151 – bruksanvisning 96011011200",
+      "document": "OM, LTH151, 96011011200, 2007-02",
+      "url": "https://content.tdr.dss.husqvarnagroup.net/pub000034649/doc000064921"
+    },
+    {
+      "id": "om-96041001903",
+      "tier": 1,
+      "title": "Husqvarna LTH151 – bruksanvisning 96041001903",
+      "document": "OM, LTH151, 96041001903, 2007-10",
+      "url": "https://content.tdr.dss.husqvarnagroup.net/pub000034663/doc000064934"
+    },
+    {
+      "id": "om-96041020700",
+      "tier": 1,
+      "title": "Husqvarna LTH151 – bruksanvisning 96041020700",
+      "document": "OM, LTH151, 96041020700, 2010-09",
+      "url": "https://content.tdr.dss.husqvarnagroup.net/pub000046231/doc000082753"
+    }
+  ],
+  "claims": [
+    {
+      "id": "manual-96011011200",
+      "statement": "Husqvarna tillhandahåller en separat bruksanvisning för detta produktnummer.",
+      "variant": "96011011200",
+      "locator": "Husqvarnas dokumentlista och PDF:ens dokumenttitel",
+      "grade": "A",
+      "sourceId": "om-96011011200",
+      "topic": "A"
+    },
+    {
+      "id": "manual-96041001903",
+      "statement": "Husqvarna tillhandahåller en separat bruksanvisning för detta produktnummer.",
+      "variant": "96041001903",
+      "locator": "Husqvarnas dokumentlista och PDF:ens dokumenttitel",
+      "grade": "A",
+      "sourceId": "om-96041001903",
+      "topic": "A"
+    },
+    {
+      "id": "manual-96041020700",
+      "statement": "Husqvarna tillhandahåller en separat bruksanvisning för detta produktnummer.",
+      "variant": "96041020700",
+      "locator": "Husqvarnas dokumentlista och PDF:ens dokumenttitel",
+      "grade": "A",
+      "sourceId": "om-96041020700",
+      "topic": "A"
+    },
+    {
+      "id": "lutning-96041001903",
+      "statement": "Bruksanvisningen förbjuder användning på sluttningar över 5°. Detta är inte ett generellt värde för LTH151.",
+      "variant": "96041001903",
+      "locator": "PDF-sida 3, Safety Rules, III. OPERATION",
+      "grade": "A",
+      "sourceId": "om-96041001903",
+      "topic": "G"
+    },
+    {
+      "id": "lutning-96041020700",
+      "statement": "Bruksanvisningen förbjuder användning på sluttningar över 15°. Detta är inte ett generellt värde för LTH151.",
+      "variant": "96041020700",
+      "locator": "PDF-sida 3, Safety Rules, III. OPERATION",
+      "grade": "A",
+      "sourceId": "om-96041020700",
+      "topic": "G"
+    }
+  ],
+  "topics": {
+    "A": {
+      "state": "gap",
+      "note": "Tre exakta produktnummer har var sin officiell bruksanvisning. Fullständig versionsförteckning och produktionsår återstår att kontrollera."
+    },
+    "B": {
+      "state": "gap",
+      "note": "Chassi och modellutföranden är inte fullständigt granskade inom detta underlag."
+    },
+    "C": {
+      "state": "gap",
+      "note": "Motorerna är inte verifierade systematiskt per produktnummer i denna säkerhetsgranskning."
+    },
+    "D": {
+      "state": "gap",
+      "note": "Transmissionerna är inte verifierade systematiskt per produktnummer här."
+    },
+    "E": {
+      "state": "gap",
+      "note": "Hjul och däck omfattas inte av denna granskning av manualer och lutning."
+    },
+    "F": {
+      "state": "gap",
+      "note": "Reglage och funktioner behöver fortfarande granskas per relevant variant."
+    },
+    "G": {
+      "state": "gap",
+      "note": "Två originalmanualer ger olika körgränser. Övriga varianter och säkerhetssystem är inte fullständigt granskade."
+    },
+    "H": {
+      "state": "gap",
+      "note": "Klippaggregat och kompatibilitet kräver separat verifiering per variant."
+    },
+    "I": {
+      "state": "gap",
+      "note": "Tillbehör och deras begränsningar kräver separat underlag per produktnummer."
+    },
+    "J": {
+      "state": "gap",
+      "note": "Servicevärden och intervall behöver granskas separat per maskin- och motorversion."
+    },
+    "K": {
+      "state": "gap",
+      "note": "Reservdelsnummer och ersättningsnummer behöver kontrolleras mot rätt reservdelskatalog."
+    },
+    "L": {
+      "state": "gap",
+      "note": "Begagnatkontroller behöver uppdateras efter en fullständig versionsgranskning."
+    },
+    "M": {
+      "state": "gap",
+      "note": "Felsökningsråd behöver följas upp mot rätt operatörs- och verkstadslitteratur."
+    }
+  },
+  "gaps": [
+    "Komplettera övriga produktversioner, reservdelsunderlag och forskningsområden inför release.",
+    "Ingen fullständig manuell releasegranskning har gjorts."
+  ]
+}
