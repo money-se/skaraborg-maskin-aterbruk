@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "husqvarna-lth151",
   "status": "needs_research",
-  "reviewDate": "2026-12-15",
-  "scope": "Avgränsad granskning av manualer och säkerhet, remmar för tre produktnummer, transmissioner för fem samt motorbeteckningar för två. Ingen fullständig releasegranskning.",
+  "reviewDate": "2027-01-02",
+  "scope": "Avgränsad granskning av manualer och säkerhet, remmar och klippaggregat för tre produktnummer, transmissioner för fem samt motorbeteckningar för två. Ingen fullständig releasegranskning.",
   "sources": [
     {
       "id": "om-96011011200",
@@ -231,6 +231,42 @@
       "grade": "A",
       "sourceId": "ipl-96041020700",
       "topic": "C"
+    },
+    {
+      "id": "deck-96011011300",
+      "statement": "Sprängskissen för klippaggregatet listar aggregatkåpa 532 19 25-56 (position 1), kniv 532 19 39-57 (position 11) och knivaxelenhet 532 19 28-72 (position 13). Katalognumren bekräftar inte utbytbarhet eller aktuella ersättningar.",
+      "variant": "96011011300",
+      "locator": "PDF-sida 8, klippaggregat position 1, 11 och 13",
+      "grade": "A",
+      "sourceId": "ipl-96011011300",
+      "topic": "H"
+    },
+    {
+      "id": "deck-96041001903",
+      "statement": "Sprängskissen för klippaggregatet listar aggregatkåpa 532 19 42-51 (position 1), kniv 532 19 39-57 (position 11) och knivaxelenhet 532 19 28-72 (position 13). Samma sida anger komplett ersättningsaggregat 532 40 04-22. Katalognumren bekräftar inte utbytbarhet eller aktuella ersättningar.",
+      "variant": "96041001903",
+      "locator": "PDF-sida 16, klippaggregat position 1, 11 och 13, samt onumrerad rad för komplett ersättningsaggregat",
+      "grade": "A",
+      "sourceId": "ipl-96041001903",
+      "topic": "H"
+    },
+    {
+      "id": "deck-96041020700",
+      "statement": "Sprängskissen för klippaggregatet listar aggregatkåpa 532 43 45-67 (position 1), kniv 532 19 39-57 (position 11) och knivaxelenhet 532 19 28-72 (position 13). Samma sida anger komplett ersättningsaggregat 532 44 33-58. Katalognumren bekräftar inte utbytbarhet eller aktuella ersättningar.",
+      "variant": "96041020700",
+      "locator": "PDF-sida 16, klippaggregat position 1, 11 och 13, samt onumrerad rad för komplett ersättningsaggregat",
+      "grade": "A",
+      "sourceId": "ipl-96041020700",
+      "topic": "H"
+    },
+    {
+      "id": "deck-blade-alternate-96011011300",
+      "statement": "På en separat reservdelssida anges även knivnummer 532 19 25-55. Förhållandet till numret 532 19 39-57 på sprängskissen är inte verifierat.",
+      "variant": "96011011300",
+      "locator": "PDF-sida 14, rad BLADE; jämför PDF-sida 8 position 11",
+      "grade": "A",
+      "sourceId": "ipl-96011011300",
+      "topic": "H"
     }
   ],
   "topics": {
@@ -264,7 +300,7 @@
     },
     "H": {
       "state": "gap",
-      "note": "Klippaggregat och kompatibilitet kräver separat verifiering per variant."
+      "note": "Tre klippaggregat är delvis identifierade i originalkataloger; relationen mellan två knivnummer, fullständiga aggregatvarianter och utbytbarhet återstår."
     },
     "I": {
       "state": "gap",
@@ -291,6 +327,7 @@
     "Komplettera övriga produktversioner, reservdelsunderlag och forskningsområden inför release.",
     "Ingen fullständig manuell releasegranskning har gjorts.",
     "Verifiera remvarianter för övriga produktnummer, eventuella originalersättningar och separat monterade aggregat.",
-    "Fyll på motor- och transmissionsmatrisen för fler produktnummer; verifiera separata monterings- och kompatibilitetsuppgifter innan sådana publiceras."
+    "Fyll på motor- och transmissionsmatrisen för fler produktnummer; verifiera separata monterings- och kompatibilitetsuppgifter innan sådana publiceras.",
+    "Verifiera aktuella ersättningsnummer, relationen mellan de två knivnumren för 96011011300 och kompatibilitet samt infästningar för aggregat per produktnummer."
   ]
 }
